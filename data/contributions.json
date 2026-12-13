@@ -1,14 +1,14 @@
 {
   "username": "subhwastaken",
-  "generated_at": "2026-12-12T22:02:03Z",
+  "generated_at": "2026-12-13T21:25:42Z",
   "range": {
-    "start": "2025-12-13",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 2215,
-  "active_days": 284,
+  "total_contributions": 2209,
+  "active_days": 283,
   "avg_per_active_day": 7.8,
-  "profile_views": 250,
+  "profile_views": 253,
   "current_streak": {
     "length": 36,
     "start": "2026-11-07",
@@ -26,7 +26,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 13
+      "total": 6
     },
     {
       "month": "2026-01",
@@ -74,15 +74,10 @@
     },
     {
       "month": "2026-12",
-      "total": 184
+      "total": 185
     }
   ],
   "days": [
-    {
-      "date": "2025-12-13",
-      "count": 7,
-      "level": 1
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1900,8 +1895,13 @@
     },
     {
       "date": "2026-12-12",
-      "count": 1,
+      "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0
     }
   ]
 }
